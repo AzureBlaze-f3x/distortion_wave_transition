@@ -1,0 +1,32 @@
+name: distortion_wave_transition
+description: >-
+  Colourful distortion-wave transition between two Flutter screens.
+  Choose the colours and direction, and drive it with a bool or a controller.
+version: 0.1.0
+homepage: https://github.com/AzureBlaze-f3x/distortion_wave_transition
+repository: https://github.com/AzureBlaze-f3x/distortion_wave_transition
+issue_tracker: https://github.com/AzureBlaze-f3x/distortion_wave_transition/issues
+topics:
+  - animation
+  - transition
+  - shader
+  - ui
+  - effects
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  shaders:
+    - shaders/wave_lens.frag
+    - shaders/wave_band.frag

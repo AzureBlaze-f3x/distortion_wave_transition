@@ -1,0 +1,20 @@
+# Used instead of .gitignore when the package is published.
+.dart_tool/
+.idea/
+.packages
+build/
+pubspec_overrides.yaml
+/pubspec.lock
+*.iml
+.metadata
+.DS_Store
+.swiftpm/
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# Maintainer notes. Not part of the package users install.
+PUBLISHING_GUIDE.md
