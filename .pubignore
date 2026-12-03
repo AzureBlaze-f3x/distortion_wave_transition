@@ -15,6 +15,3 @@ pubspec_overrides.yaml
 .history
 .svn/
 migrate_working_dir/
-
-# Maintainer notes. Not part of the package users install.
-PUBLISHING_GUIDE.md

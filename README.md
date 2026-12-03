@@ -5,9 +5,6 @@ You pick the colours and the direction, and you hand it the two screens.
 
 ![Distortion wave transition](example/demo.gif)
 
-Upload steps for maintainers live in `PUBLISHING_GUIDE.md` in the source
-repository. That file is not part of the package installed from pub.dev.
-
 ## Features
 
 - A shader wave between any two widgets, driven by a `bool` or a controller.
