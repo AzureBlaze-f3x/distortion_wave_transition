@@ -26,6 +26,10 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
 
+screenshots:
+  - description: A distortion wave opening between two screens.
+    path: example/demo.gif
+
 flutter:
   shaders:
     - shaders/wave_lens.frag

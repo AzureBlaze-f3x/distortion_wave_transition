@@ -97,40 +97,12 @@ was already published, and it will not let you overwrite one.
 
 ## 4. Record a demo GIF
 
-The README has a written placeholder where the animation should be. pub.dev
-renders that README, so a GIF is the first thing people see.
+The recording is already in the repo as `example/demo.gif` (about 600 KB).
+`README.md` shows it, and `pubspec.yaml` lists it under `screenshots`, which
+is the preview on the pub.dev sidebar.
 
-1. Run the example on a phone or simulator:
-
-```bash
-cd example
-flutter run
-```
-
-2. The demo is two placeholder screens (Checkout and Payment sent), a row of
-   colour chips, and Up / Across / Ring. Tap **Pay $48.00**. Record one
-   opening and one close. Five seconds is enough.
-3. Save the recording as `example/demo.gif`. Keep it small (under about 2 MB).
-   A 15 fps crop of the phone screen is plenty.
-4. In `README.md`, delete the placeholder paragraph and put this in its place
-   (with your real username):
-
-```markdown
-![Distortion wave transition](https://raw.githubusercontent.com/AzureBlaze-f3x/distortion_wave_transition/main/example/demo.gif)
-```
-
-5. Optional, but it puts a still on the pub.dev sidebar. Add this to
-   `pubspec.yaml` only after the file exists. A missing file is a publish
-   warning.
-
-```yaml
-screenshots:
-  - description: A distortion wave opening between two screens.
-    path: example/demo.gif
-```
-
-Commit the GIF and the README change, and push, before you publish. Otherwise
-the image URL 404s on the package page.
+Replace that file if you record a new one. Keep it under about 2 MB, and keep
+the same path so the README and the screenshot entry stay valid.
 
 ---
 

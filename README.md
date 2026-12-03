@@ -3,13 +3,7 @@
 A colourful distortion wave that carries one Flutter screen into the next.
 You pick the colours and the direction, and you hand it the two screens.
 
-Replace this block with a short GIF of the example app before you publish.
-Record it from `example/` and commit it as `example/demo.gif`, then swap
-the block for:
-
-```markdown
-![Distortion wave transition](https://raw.githubusercontent.com/AzureBlaze-f3x/distortion_wave_transition/main/example/demo.gif)
-```
+![Distortion wave transition](example/demo.gif)
 
 Upload steps for maintainers live in `PUBLISHING_GUIDE.md` in the source
 repository. That file is not part of the package installed from pub.dev.
